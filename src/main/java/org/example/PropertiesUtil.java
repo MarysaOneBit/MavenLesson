@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.util.Properties;
 
 public final class PropertiesUtil {
+    // Читаем с файла application.properties наши данные
     private static Properties PROPERTIES = new Properties();
     static {
         loadProperties();
@@ -11,6 +12,7 @@ public final class PropertiesUtil {
     private PropertiesUtil() {
 
     }
+    // Используем поиск по ключу
     public static String get(String key) {
         return PROPERTIES.getProperty(key);
     }
